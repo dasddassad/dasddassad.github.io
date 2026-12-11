@@ -11,7 +11,7 @@ cv_link: /assets/files/Yuang_Zhang_CV.pdf
 
 short_bio_text_justify: false
 short_bio: >-
-  <p>I am a Ph.D. student in Computer Science at George Mason University, advised by
+  <p>I am a Ph.D. student in Computer Science at George Mason University, where I am fortunate to work with
   <a href="https://people.cs.gmu.edu/~fangyiyu/">Fang-Yi Yu</a>.</p>
   <p>My research focuses on mechanisms for eliciting reliable information from strategic
   agents. I work on strategic auditing, peer prediction with cheap signals, and truthful
